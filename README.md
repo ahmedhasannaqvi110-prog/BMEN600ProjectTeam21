@@ -28,11 +28,11 @@ The code file contains:
 
   1. Future Cognitive Risk Scale: This file contains the HTML of our final results for our dataset analysis
 
-  2. oasis3_future_risk_colab(6): This file contains the entire code and outputs. The entire code is broken down into sections (a total of 11 sections) and each section has the description of what it is looking to resolve and its expected output.
+  2. oasis3_future_risk_colab(6): This file contains the entire code and outputs. The entire code is broken down into sections (a total of 11 sections) and each section has the description of what it is looking to resolve and its expected output. All the relevant figures and tables in our output are clearly visible.
   
 The figure file contains:
     
-  1. Important Figures.pdf: This file contains all relevant figures that validate our preliminary results
+  1. Important Figures.pdf: This file contains all relevant figures that validate our final results
 
 ### Steps to run the current progress check: 
 To run the current progress check, access and download the HTML of the future cognitive risk scale in the coding file and input relevant information to see how the cognitive risk score changes 
