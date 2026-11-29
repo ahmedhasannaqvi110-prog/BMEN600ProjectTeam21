@@ -4,7 +4,7 @@
 
 
 ### Alzheimer's Disease Future Cognitive Risk Scale
-### RQ: Can MRI-based imaging (for Alzheimer’s, measuring brain volume) combined with specific risk factors help produce a likelihood scale ratio that accurately identifies individuals at higher risk of dementia in the future?
+### RQ: Can MRI-Based Imaging Combined with Specific Risk Factors Analysis Help Produce a Likelihood Scale That Accurately Identifies Individuals Who Will Develop Cognitive Impairment in the Future?”
 ### Dataset:
 OASIS-3 Longitudinal Multimodal Neuroimaging, Clinical, and Cognitive Dataset for Normal Aging and Alzheimer’s Disease. This dataset contained 39 files and we used 6 of these files as listed below based on relevance to our research question.
 ### Access Instructions: 
