@@ -28,7 +28,7 @@ The code file contains:
 
   1. Future Cognitive Risk Scale: This file contains the HTML of our preliminary results for our dataset analysis
 
-  2. oasis3_future_risk_colab(1): This file contains the entire code and outputs
+  2. oasis3_future_risk_colab(6): This file contains the entire code and outputs
   
 The figure file contains:
     
