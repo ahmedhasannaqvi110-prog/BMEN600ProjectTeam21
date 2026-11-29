@@ -54,7 +54,7 @@ We used Google Collab to run the code, generate the figures and verify the valid
 A literature search was performed using Scopus and Consensus, while Claude Code was utilized in developing our model. The retrieved articles were reviewed by the team, and relevant information was included accordingly. The Claude output was verified by rerunning the complete analysis independently in Google Colab, which confirmed that the code ran without errors and reproduced the same results. We also checked all variable definitions against the official OASIS-3 and NACC dictionaries to ensure our model used each variable as defined in the dataset.
 
 ### Author Contributions:
-The team divided the work by area, with one or two leads and at least one reviewer for each part. Sophia led the writing of the Introduction and Motivation, with everyone else reviewing. Sophia and Sayna led the Dataset, Background and Research Gap, reviewed by Qurat Ul Ain and Ahmed. Qurat Ul Ain led the Proposed Methods and Evaluation and the figure, and Ahmed led the coding and data analysis; the rest of the team reviewed both. Sophia and Ahmed led the GitHub repository, and Sayna led the timeline, with the other members reviewing.
+The team divided the project work by area, with one or two leads and at least one reviewer for each part. Sayna led the Abstract and Introduction component, which was reviewed by other 3 members. Qurat Ul Ain led the Data and Methods component while Ahmed led the coding, data analysis and results part which were all reviewed by the other members. Sophia conceptualized the initial project idea and was involved in literature review and the discussion as well as updating the GitHub repository. 
 
 
 
