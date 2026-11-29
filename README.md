@@ -41,7 +41,7 @@ The code file contains:
      10. Calibration: Compares cross-validated predicted 5-year risk with what actually happened.
      11. Data leakage checks: Confirms that no test data or future information leaked into training. All checks PASS
      
-    The figure file contains:
+The figure file contains:
     
   1. Important Figures.pdf: This file contains all relevant figures that validate our final results
 
