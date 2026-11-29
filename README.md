@@ -29,42 +29,18 @@ The code file contains:
   1. Future Cognitive Risk Scale: This file contains the HTML of our final results for our dataset analysis
 
   2. oasis3_future_risk_colab(6): This file contains the entire code and outputs. The entire code is broken down into sections (a total of 11 sections) and each section has the description of what it is looking to resolve and its expected output. All the relevant figures and tables in our output are clearly visible.
-     1. Build the cohort (with 1.1 and 1.2)
-        Loads the OASIS-3 files (demographics, CDR, health history, physical exam, GDS and FreeSurfer volumes).
-        Picks each person's first cognitively normal MRI   with later follow-up and applies the exclusions. Summarizes the final cohort, and compares the 127 excluded people with the 782 analyzed.
-
-    2. Cross-check against the official "always normal" list
-        A data-quality check against OASIS-3's list of participants who stayed cognitively normal.
-        Output: none of the 225 converters among the 909 eligible appear on that list.
-
-    3. Compare models
-        Cross-validated Cox models (n = 909, missing hypertension filled with the most common value). Tests whether whole-brain volume or hippocampal volume adds to age, education and hypertension.
-
-    4. Screen other risk factors
-        Adds each of 11 candidate factors to the core model one at a time.
-        Output: HR, 95% CI and C-index gain for each factor.
-
-    5. Build the points scale (with 5.1)
-        Fits the final Cox model on the 782 and converts it into a 0–16 score with the Sullivan method (1 point = 5 years of age). 5.1 compares hypertension unadjusted, age-adjusted and in the full model.
-
-    6. Cross-validated likelihood ratios (with 6.1)
-        Uses 10-fold × 5 cross-validation on the 524 people with a known 5-year outcome (121 converted). Computes the LR for each tier, with 2,000-resample bootstrap CIs, plus the AUC and its CI. 6.1 plots observed conversion by tier over time.
-
-    7. Score a patient
-    Shows the valid input ranges, then scores an example patient.
-    
-    8. Sensitivity analysis (with 8.1)
-    Re-runs the analysis without the 44 people who had a CDR above 0 before baseline. 8.1 looks up later clinician diagnoses among converters.
-
-    9. Paired bootstrap
-    Tests whether adding HV significantly improves the C-index (2,000 paired resamples).
-
-    10. Calibration
-    Compares cross-validated predicted 5-year risk with what actually happened.
-
-    11. Data leakage checks
-    Confirms that no test data or future information leaked into training. All checks PASS
-  
+     1. Build the cohort
+     2. Cross-check against the official "always normal" list: A data-quality check against OASIS-3's list of participants who stayed cognitively normal. Output: none of the 225 converters among the 909 eligible appear on that list.
+     3. Compare models
+     4. Screen other risk factors
+     5. Build the points scale (with 5.1): Fits the final Cox model on the 782 and converts it into a 0–16 score with the Sullivan method (1 point = 5 years of age). 5.1 compares hypertension unadjusted, age-adjusted and in the full model.
+     6. Cross-validated likelihood ratios (with 6.1): Uses 10-fold × 5 cross-validation on the 524 people with a known 5-year outcome (121 converted). Computes the LR for each tier, with 2,000-resample bootstrap CIs, plus the AUC and its CI. 6.1 plots observed conversion by tier over time.
+     7. Score a patient
+     8. Sensitivity Analysis (with 8.1): Re-runs the analysis without the 44 people who had a CDR above 0 before baseline. 8.1 looks up later clinician diagnoses among converters
+     9. Paired bootstrap: Tests whether adding HV significantly improves the C-index (2,000 paired resamples).
+     10. Calibration: Compares cross-validated predicted 5-year risk with what actually happened.
+     11. Data leakage checks: Confirms that no test data or future information leaked into training. All checks PASS
+     
     The figure file contains:
     
   1. Important Figures.pdf: This file contains all relevant figures that validate our final results
