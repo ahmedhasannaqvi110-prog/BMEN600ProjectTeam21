@@ -48,7 +48,7 @@ The figure file contains:
 ### Steps to run the current progress check: 
 To run the current progress check, access and download the HTML of the future cognitive risk scale in the coding file and input relevant information to see how the cognitive risk score changes 
 ### Software: 
-We used Google Collab to run the code, generate the figures and verify the validity of our output 
+The analysis was written in Python and run in Google Colab, using pandas and NumPy for data handling, statsmodels for the Cox models, scikit-learn for cross-validation and AUC, and Matplotlib for the figures. 
 
 ### AI Use: 
 A literature search was performed using Scopus and Consensus, while Claude Code was utilized in developing our model. The retrieved articles were reviewed by the team, and relevant information was included accordingly. The Claude output was verified by rerunning the complete analysis independently in Google Colab, which confirmed that the code ran without errors and reproduced the same results. We also checked all variable definitions against the official OASIS-3 and NACC dictionaries to ensure our model used each variable as defined in the dataset.
