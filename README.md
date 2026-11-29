@@ -3,7 +3,7 @@
 ## Team Members Present: Sayna Abedi,Qurat Ul Ain Khalid, Sophia Trombetta, Ahmed Naqvi
 
 
-### Alzheimer's Disease Future Cognitive Risk Scale
+###  Future Cognitive Impairment Risk Scale
 ### RQ: Can MRI-Based Imaging Combined with Specific Risk Factors Analysis Help Produce a Likelihood Scale That Accurately Identifies Individuals Who Will Develop Cognitive Impairment in the Future?”
 ### Dataset:
 OASIS-3 Longitudinal Multimodal Neuroimaging, Clinical, and Cognitive Dataset for Normal Aging and Alzheimer’s Disease. This dataset contained 39 files and we used 6 of these files as listed below based on relevance to our research question.
