@@ -46,7 +46,7 @@ The figure file contains:
   1. Important Figures.pdf: This file contains all relevant figures that validate our final results
 
 ### Steps to run the current progress check: 
-To run the current progress check, access and download the HTML of the future cognitive risk scale in the coding file and input relevant information to see how the cognitive risk score changes 
+Scoring tool: access and download the HTML of the future cognitive risk scale in the coding file and input relevant information to see how the cognitive risk score changes 
 ### Software: 
 The analysis was written in Python and run in Google Colab, using pandas and NumPy for data handling, statsmodels for the Cox models, scikit-learn for cross-validation and AUC, and Matplotlib for the figures. 
 
